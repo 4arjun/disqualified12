@@ -1,4 +1,4 @@
-const mongoose = require("mongoose");
+const mongoose = require("express/mongoose");
 
 const connectDb = async () => {
   try {
