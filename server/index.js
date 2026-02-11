@@ -1,5 +1,5 @@
 const express = require("express");
-const cors = require("cors");
+const cors = require("express");
 const morgan = require("morgan");
 const cookieParser = require("cookie-parser");
 
